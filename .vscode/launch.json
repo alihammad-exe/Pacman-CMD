@@ -1,0 +1,27 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run PacMan Game (Main)",
+            "request": "launch",
+            "mainClass": "pacman.Main",
+            "vmArgs": "--enable-native-access=ALL-UNNAMED",
+            "console": "integratedTerminal"
+        },
+        {
+            "type": "java",
+            "name": "Run Walker Demo",
+            "request": "launch",
+            "mainClass": "pacman.WalkerDemo",
+            "console": "integratedTerminal"
+        },
+        {
+            "type": "java",
+            "name": "Run Game Tests",
+            "request": "launch",
+            "mainClass": "pacman.GameTests",
+            "console": "integratedTerminal"
+        }
+    ]
+}
